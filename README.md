@@ -83,6 +83,13 @@ GitHub will not preview a `.pptx` in the browser — click the file, then
 | 2 | [Large language models as a working tool](lectures/week02) |
 | 3 | [Sport data literacy](lectures/week03) |
 
+## The course project app
+
+In the Week 5 extra session an agent built a working sports analytics platform from a written
+plan: upload a table, explore it, predict a risk with leakage and rare-outcome warnings built in,
+and profile athletes. The code, the plan it was built from, and how to run it on your own computer
+are in **[app/](app)**.
+
 ## The syllabus
 
 **[SYLLABUS.md](SYLLABUS.md)** — learning outcomes, the fourteen-week schedule, assessment weights, the policy on using AI tools, required software, and the research-ethics route for term projects.

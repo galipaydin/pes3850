@@ -19,3 +19,5 @@ GitHub cannot preview a .pptx in the browser.
 
 For your term project: do steps 0 and 1, keep the questions the agent asked you, and
 bring both to the project check-in.
+
+The app the agent built from these three documents is in [`app/`](../../../app).
